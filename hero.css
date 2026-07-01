@@ -1,0 +1,61 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.nav-menu {
+    background-color:beige;
+    justify-content: space-between;
+    align-items: center;
+    display: flex;   
+    border: 1px solid #000;
+    color:brown;
+    padding: 16px;
+
+}
+
+.nav-menu ul{
+    display: flex;
+    gap: 16px;
+}
+
+.nav-menu .nav-item{
+    font-size: 16px;
+    font-style: none;
+    list-style: none;
+    color:black;
+    
+}
+
+span {
+    color: crimson;
+}
+
+.home {
+    background-color:burlywood ;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    gap: 32px;
+}
+
+.home h1 {
+    font-size: 48px;
+    color: brown;
+}
+
+.home p {
+    font-size: 28px;
+    color: maroon;
+    text-align: center;
+}
+
+.btn-home {
+    border: 2px solid black;
+    padding: 8px;
+    border-radius: 4px;
+    background-color: brown;
+    color: white;
+}
